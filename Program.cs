@@ -1,33 +1,6 @@
-﻿/*
-    Veri Tipi Dönüşümüne Neden İhtiyaç Duyarız?
-    // implicist casting => bilinçsiz tür dönüşümü
-    // explicit casting => bilinçli tür dönüşümü
-*/
+﻿// Nullable Types
 
-int a = 10;
-long b = a;
+int? maas = 10; // (database)
 
-long d = 20;
-int e = (int)d;
-
-double f = 20.5;
-float g = (float)f;
-
-double h = 10.5;
-int i = (int)h;
-
-Console.WriteLine(i);
-
-// Console.Write("1.sayı: ");
-// var sayi1 = Convert.ToInt32(Console.ReadLine()); // string to int
-
-// Console.Write("2.sayı: ");
-// var sayi2 = Convert.ToInt32(Console.ReadLine());
-
-// var toplam = sayi1 + sayi2;
-
-// Console.Write(toplam);
-
-// Burada sonucu string olarak verir. Yani girdiğin iki sayıyı yan yana yazar sayısal olarak toplamaz.
-// Bu yüzden veri tipi dönüşümüne ihtiyaç duyarız.
-
+Console.WriteLine(maas.HasValue);
+Console.WriteLine(maas.GetValueOrDefault());
